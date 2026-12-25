@@ -18,4 +18,6 @@ git clone https://github.com/SieghartSaladdin/godot-horor-coop && mkdir -p ~/.cl
 
 Dites di Linux dengan Godot 4.8. Foto otomatis butuh `xvfb`. Dubbing butuh kunci Gemini milikmu sendiri lewat `GEMINI_API_KEY`.
 
+Untuk UI, pasang juga skill [anti-slop](https://github.com/miqdadbadjuber/anti-slop) (bagian `antislop-ui`). Skill itu buatan orang lain dan tidak ikut di repo ini.
+
 Contoh dan referensinya memuat bocoran isi kedua game.
