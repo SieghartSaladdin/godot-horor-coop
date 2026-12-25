@@ -1,0 +1,19 @@
+# Salin ke /etc/systemd/system/matilampu.service di server. Isi /opt/matilampu: MatiLampu.x86_64
+[Unit]
+Description=Server Mati Lampu
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/matilampu/MatiLampu.x86_64 --headless -- --server --port=7778
+Restart=always
+RestartSec=3
+DynamicUser=yes
+StateDirectory=matilampu
+Environment=HOME=/var/lib/matilampu
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

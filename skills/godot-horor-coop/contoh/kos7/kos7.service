@@ -1,0 +1,19 @@
+# Salin ke /etc/systemd/system/kos7.service di server. Isi /opt/kos7: KosNomor7.x86_64
+[Unit]
+Description=Server Kos Nomor 7
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/kos7/KosNomor7.x86_64 --headless -- --server --port=7777
+Restart=always
+RestartSec=3
+DynamicUser=yes
+StateDirectory=kos7
+Environment=HOME=/var/lib/kos7
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

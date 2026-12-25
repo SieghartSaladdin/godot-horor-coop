@@ -1,0 +1,43 @@
+config_version=5
+
+[application]
+
+config/name="Kos Nomor 7"
+run/main_scene="res://main.tscn"
+run/flush_stdout_on_print=true
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://assets/ikon.svg"
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=true
+boot_splash/image="res://assets/muat.png"
+
+[autoload]
+
+Net="*res://scripts/net.gd"
+Sfx="*res://scripts/sfx.gd"
+
+[audio]
+
+driver/mix_rate=48000
+driver/output_latency=5
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+lights_and_shadows/directional_shadow/size=2048
+
+[shader_globals]
+
+baris={
+"type": "float",
+"value": 360.0
+}
